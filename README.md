@@ -1,24 +1,6 @@
 # CSV Insight Dashboard MVP
 
-### 👋 Hi, I'm Ramesh Swamynathan
-🚀 Full Stack Engineer | 17+ Years Experience | Node.js, React, Angular, JavaScript, TypeScript, Java Spring Boot, Python, LangChain, LLM Integration.
-
-💡 Passionate about building scalable web applications and AI-driven automation tools.  
-🌍 Ex-Cognizant UK | Delivered digital services for Public Sector, BFSI, and E-commerce clients.  
-
-You're welcome to FOLLOW or STARS⭐️ my open repo.
-
-### 🔥 Featured Projects
-- 🧠 [Voice-to-Agile-User-Story](https://github.com/Srameshgitnow/voice-to-agile-user-story)
-- 🤖 [LangChain-Intelligent-Agent](https://github.com/Srameshgitnow/langchain-intelligent-agent)
-- 📸 [Receipt-AI-Extractor](https://github.com/Srameshgitnow/receipt-ai-extractor-backend)
-- 💬 [ChatWithYourData](https://github.com/Srameshgitnow/ChatWithYourData)
-- 🔍 [NodeJs-Elasticsearch-Products](https://github.com/Srameshgitnow/NodeJs-Elasticsearch-products)
-
-📫 [LinkedIn](https://www.linkedin.com/in/ramesh-s-7325338/)
-
-
-A lightweight open-source application blueprint for uploading CSV files, rendering them in a table, applying sorting and filtering, and visualizing data through charts and AI-powered insights.
+A lightweight open-source application for uploading CSV files, exploring them in a table, and visualizing the data through charts and AI-assisted insights.
 
 ## Features at a Glance
 
@@ -40,15 +22,6 @@ This project helps users:
 - explore data with an AI assistant for summaries, trends, and data-quality checks
 - get smart chart recommendations that automatically drive the preview chart
 - optionally save dashboard views or chart configurations in future iterations
-
-## Open Source Status
-
-This blueprint is designed to be open source and can be licensed under MIT. It is suitable for:
-
-- GitHub portfolio projects
-- technical blog walkthroughs
-- startup MVP exploration
-- internal tooling prototypes
 
 ## Core Features
 
@@ -144,18 +117,6 @@ The current AI experience is implemented as a lightweight, rule-based assistant 
 3. Expand the AI assistant with richer context-aware insights.
 4. Add export/share capabilities for generated charts and summaries.
 
-## Business / Blog Angle
-
-This project is a strong candidate for a portfolio or blog article because it combines:
-
-- frontend engineering
-- data visualization
-- backend ingestion
-- analytics workflow design
-- AI-assisted exploration
-- modern dashboard UX patterns
-
 ## License
 
 MIT
->>>>>>> 04b5d69 (Initial commit and features added)
