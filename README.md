@@ -73,14 +73,6 @@ If you find this project useful, please consider giving it a star. Stars help in
 
 Your support helps this repository reach more developers, analysts, and teams looking for a clean CSV analytics dashboard blueprint.
 
-## Featured projects
-
-- 🧠 [Voice-to-Agile-User-Story](https://github.com/Srameshgitnow/voice-to-agile-user-story)
-- 🤖 [LangChain-Intelligent-Agent](https://github.com/Srameshgitnow/langchain-intelligent-agent)
-- 📸 [Receipt-AI-Extractor](https://github.com/Srameshgitnow/receipt-ai-extractor-backend)
-- 💬 [ChatWithYourData](https://github.com/Srameshgitnow/ChatWithYourData)
-- 🔍 [NodeJs-Elasticsearch-Products](https://github.com/Srameshgitnow/NodeJs-Elasticsearch-products)
-
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/ramesh-s-7325338/)
