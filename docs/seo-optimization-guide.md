@@ -4,7 +4,7 @@
 
 This repository can rank better on GitHub and search engines when its title, descriptions, keywords, and project positioning clearly match the problems it solves.
 
-The project is a CSV analytics dashboard blueprint that helps users upload spreadsheet data, explore rows, generate charts, and receive AI-inspired insights.
+The project is a CSV analytics dashboard blueprint that helps users upload spreadsheet data, explore rows, generate charts, and receive insights.
 
 ## Recommended SEO positioning
 
@@ -15,7 +15,6 @@ Use these phrases consistently across the repo, README, social posts, and projec
 - React analytics dashboard
 - TypeScript dashboard template
 - Node.js CSV parsing project
-- AI insights dashboard
 - spreadsheet to dashboard
 - business intelligence dashboard example
 - data visualization project
@@ -41,7 +40,7 @@ A strong GitHub project description should include:
 
 Example:
 
-Open-source CSV analytics dashboard built with React, TypeScript, and Node.js. Upload spreadsheet data, explore records in a table, generate charts, and discover AI-powered insights from business datasets.
+Open-source CSV analytics dashboard built with React, TypeScript, and Node.js. Upload spreadsheet data, explore records in a table, generate charts, and discover insights from business datasets.
 
 ## Keywords to include
 
@@ -56,7 +55,6 @@ Include a compact set of keywords in the README, package metadata, and repositor
 - nodejs
 - open source
 - business intelligence
-- ai insights
 
 ## Star-attraction messaging
 
@@ -66,7 +64,7 @@ If you find this useful, please star the repository. It helps more developers di
 
 ## Suggested repository description
 
-This project is a practical open-source CSV analytics dashboard blueprint for turning tabular data into visual insights. It demonstrates how to upload CSV files, review dataset structure, generate charts, and present AI-inspired recommendations in a modern dashboard interface.
+This project is a practical open-source CSV analytics dashboard blueprint for turning tabular data into visual insights. It demonstrates how to upload CSV files, review dataset structure, generate charts, and present rule-based recommendations in a modern dashboard interface.
 
 ## Social sharing ideas
 
@@ -76,7 +74,7 @@ When sharing on LinkedIn, X, or GitHub, emphasize these benefits:
 - Build dashboard prototypes without enterprise BI tools
 - Create visual stories from raw spreadsheet data
 - Demonstrate React + Node.js + analytics architecture
-- Show AI-assisted insight generation for data exploration
+- Show rule-based insight generation for data exploration
 
 ## Content strategy
 

@@ -159,14 +159,14 @@ const App = () => {
 
   const insightText = useMemo(() => {
     if (dateColumns.length > 0 && numericColumns.length > 0) {
-      return 'AI-style recommendation: trend over time is strongest when using a date column on the X axis and a numeric measure on the Y axis.';
+      return 'Rule-based recommendation: trend over time is strongest when using a date column on the X axis and a numeric measure on the Y axis.';
     }
 
     if (categoricalColumns.length > 0 && numericColumns.length > 0) {
-      return 'AI-style recommendation: category-to-measure charts work best for distribution, comparison, and relationship storytelling.';
+      return 'Rule-based recommendation: category-to-measure charts work best for distribution, comparison, and relationship storytelling.';
     }
 
-    return 'AI-style recommendation: select a numeric measure and a category/date field to reveal a stronger pattern.';
+    return 'Rule-based recommendation: select a numeric measure and a category/date field to reveal a stronger pattern.';
   }, [categoricalColumns.length, dateColumns.length, numericColumns.length]);
 
   const aiInsights = useMemo(() => generateAIInsights(allRows, columns, stats), [allRows, columns, stats]);
@@ -196,7 +196,7 @@ const App = () => {
 
     try {
       const response = await fetch(
-        `http://localhost:3001/api/upload?page=${page}&pageSize=${nextPageSize}`,
+        `${import.meta.env.VITE_API_URL ?? 'http://localhost:3001'}/api/upload?page=${page}&pageSize=${nextPageSize}`,
         {
           method: 'POST',
           body: formData,
@@ -379,7 +379,7 @@ const App = () => {
 
       {columns.length > 0 ? (
         <section className="panel">
-          <h2>AI Assistant</h2>
+          <h2>Rule-Based Assistant</h2>
           <p className="insight-text">
             Ask simple questions and get instant summaries, trend hints, and data-quality guidance.
           </p>
@@ -390,7 +390,7 @@ const App = () => {
               value={assistantQuery}
               onChange={(event) => setAssistantQuery(event.target.value)}
             />
-            <button onClick={handleAssistantQuery}>Ask AI</button>
+            <button onClick={handleAssistantQuery}>Ask</button>
           </div>
           {assistantResponse ? <div className="assistant-response">{assistantResponse}</div> : null}
           {chartRecommendation ? (

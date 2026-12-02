@@ -1,19 +1,17 @@
 {
   "name": "csv-analytics-dashboard-blueprint",
-  "description": "Open-source CSV analytics dashboard blueprint for uploading files, exploring data, generating charts, and surfacing AI-powered insights.",
+  "description": "Upload a CSV, explore it in a filterable table, get auto-suggested charts and data-quality checks. React, Recharts, Node.",
   "private": true,
   "version": "1.0.0",
   "keywords": [
     "csv",
-    "analytics",
-    "dashboard",
     "data-visualization",
+    "dashboard",
     "react",
     "typescript",
+    "recharts",
     "nodejs",
-    "open-source",
-    "ai-insights",
-    "business-intelligence"
+    "data-analysis"
   ],
   "workspaces": [
     "apps/*"

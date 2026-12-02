@@ -4,7 +4,8 @@ import multer from 'multer';
 import { parse } from 'csv-parse/sync';
 
 const app = express();
-const port = 3001;
+const port = Number(process.env.PORT ?? 3001);
+const allowedOrigins = (process.env.ALLOWED_ORIGINS ?? '').split(',').filter(Boolean);
 const DEFAULT_PAGE_SIZE = 25;
 
 const upload = multer({
@@ -14,7 +15,15 @@ const upload = multer({
   },
 });
 
-app.use(cors());
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin || allowedOrigins.length === 0 || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error('Origin not allowed by CORS'));
+    }
+  },
+}));
 app.use(express.json());
 
 const inferColumnType = (values: string[]) => {

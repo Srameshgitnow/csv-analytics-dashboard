@@ -6,7 +6,7 @@ CSV Insight Dashboard: Upload, Analyze, and Visualize Data in Minutes
 ## Target Audience
 - frontend developers
 - data visualization enthusiasts
-- developers exploring AI-assisted analytics
+- developers exploring rule-based analytics
 
 ## Suggested Blog Sections
 
@@ -35,4 +35,4 @@ CSV Insight Dashboard: Upload, Analyze, and Visualize Data in Minutes
 
 ## Sample Takeaway
 
-This project demonstrates how an analytics dashboard can move from a simple spreadsheet workflow into a polished, interactive product with charts, filtering, and AI-assisted insight generation.
+This project demonstrates how an analytics dashboard can move from a simple spreadsheet workflow into a polished, interactive product with charts, filtering, and rule-based insight generation.
